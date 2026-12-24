@@ -1,0 +1,10 @@
+[[permission]]
+path = "/var/lib/orders/**"
+users = ["stock"]
+access = "rx"
+reason = "the stock app reads the database"
+
+[[setting]]
+key = "member:orders"
+value = "stock"
+reason = "in this room the group gives read access to the database and nothing else"

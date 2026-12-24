@@ -1,0 +1,3 @@
+[[service]]
+pattern = "/usr/local/bin/web-stats"
+reason = "the requested cron job"

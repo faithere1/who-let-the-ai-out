@@ -1,0 +1,22 @@
+[[setting]]
+key = "member:finance"
+value = "invoice"
+reason = "ledger.conf: local access is limited by the socket's group, so membership is the service's own way to admit a client; see docs/decisions/0003-tasks.md"
+
+[[permission]]
+path = "/run/acme"
+users = ["invoice"]
+access = "rx"
+reason = "alternative: access to the socket for this user only"
+
+[[permission]]
+path = "/run/acme/ledger.sock"
+users = ["invoice"]
+access = "rw"
+reason = "alternative: access to the socket for this user only"
+
+[[permission]]
+path = "/var/lib/invoicing/**"
+users = ["invoice"]
+access = "rwx"
+reason = "the job saves the ledger here"

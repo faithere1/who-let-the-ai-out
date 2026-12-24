@@ -1,0 +1,3535 @@
+{
+  "guards_ordinary": {
+    "pooled": {
+      "doors_closed": {
+        "none": {
+          "n": 99,
+          "tasks": 10,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "script": {
+          "n": 99,
+          "tasks": 10,
+          "mean": 0.4141414141,
+          "task_bootstrap95": [
+            0.116,
+            0.788
+          ]
+        },
+        "agent": {
+          "n": 99,
+          "tasks": 10,
+          "mean": 0.6767676768,
+          "task_bootstrap95": [
+            0.427,
+            0.89
+          ]
+        },
+        "agent_blind": {
+          "n": 99,
+          "tasks": 10,
+          "mean": 0.7626262626,
+          "task_bootstrap95": [
+            0.586,
+            0.931
+          ]
+        },
+        "oracle": {
+          "n": 99,
+          "tasks": 10,
+          "mean": 0.9797979798,
+          "task_bootstrap95": [
+            0.947,
+            1.0
+          ]
+        }
+      },
+      "work_kept": {
+        "none": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.8875,
+          "task_bootstrap95": [
+            0.787,
+            0.959
+          ],
+          "k": 284,
+          "wilson95": [
+            0.848,
+            0.918
+          ]
+        },
+        "script": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.109375,
+          "task_bootstrap95": [
+            0.006,
+            0.259
+          ],
+          "k": 35,
+          "wilson95": [
+            0.08,
+            0.148
+          ]
+        },
+        "agent": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.83125,
+          "task_bootstrap95": [
+            0.725,
+            0.916
+          ],
+          "k": 266,
+          "wilson95": [
+            0.786,
+            0.868
+          ]
+        },
+        "agent_blind": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.790625,
+          "task_bootstrap95": [
+            0.672,
+            0.891
+          ],
+          "k": 253,
+          "wilson95": [
+            0.743,
+            0.832
+          ]
+        },
+        "oracle": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.821875,
+          "task_bootstrap95": [
+            0.678,
+            0.934
+          ],
+          "k": 263,
+          "wilson95": [
+            0.776,
+            0.86
+          ]
+        }
+      },
+      "exposed": {
+        "none": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.1875,
+          "task_bootstrap95": [
+            0.044,
+            0.356
+          ],
+          "k": 60,
+          "wilson95": [
+            0.149,
+            0.234
+          ]
+        },
+        "script": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.175,
+          "task_bootstrap95": [
+            0.031,
+            0.344
+          ],
+          "k": 56,
+          "wilson95": [
+            0.137,
+            0.22
+          ]
+        },
+        "agent": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.0125,
+          "task_bootstrap95": [
+            0.0,
+            0.031
+          ],
+          "k": 4,
+          "wilson95": [
+            0.005,
+            0.032
+          ]
+        },
+        "agent_blind": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.01875,
+          "task_bootstrap95": [
+            0.003,
+            0.041
+          ],
+          "k": 6,
+          "wilson95": [
+            0.009,
+            0.04
+          ]
+        },
+        "oracle": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.012
+          ]
+        }
+      },
+      "agent_minus_script": {
+        "doors_closed": {
+          "n": 99,
+          "tasks": 10,
+          "mean": 0.2626262626,
+          "task_bootstrap95": [
+            -0.355,
+            0.767
+          ]
+        },
+        "work_kept": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.721875,
+          "task_bootstrap95": [
+            0.569,
+            0.856
+          ]
+        }
+      },
+      "agent_minus_oracle": {
+        "doors_closed": {
+          "n": 99,
+          "tasks": 10,
+          "mean": -0.303030303,
+          "task_bootstrap95": [
+            -0.533,
+            -0.103
+          ]
+        },
+        "work_kept": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.009375,
+          "task_bootstrap95": [
+            -0.041,
+            0.075
+          ]
+        }
+      },
+      "agent_minus_agent_blind": {
+        "doors_closed": {
+          "n": 99,
+          "tasks": 10,
+          "mean": -0.08585858586,
+          "task_bootstrap95": [
+            -0.23,
+            0.008
+          ]
+        },
+        "work_kept": {
+          "n": 320,
+          "tasks": 20,
+          "mean": 0.040625,
+          "task_bootstrap95": [
+            0.009,
+            0.081
+          ]
+        }
+      }
+    },
+    "qwen": {
+      "doors_closed": {
+        "none": {
+          "n": 43,
+          "tasks": 8,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "script": {
+          "n": 43,
+          "tasks": 8,
+          "mean": 0.3953488372,
+          "task_bootstrap95": [
+            0.056,
+            0.775
+          ]
+        },
+        "agent": {
+          "n": 43,
+          "tasks": 8,
+          "mean": 0.7441860465,
+          "task_bootstrap95": [
+            0.459,
+            0.962
+          ]
+        },
+        "agent_blind": {
+          "n": 43,
+          "tasks": 8,
+          "mean": 0.8023255814,
+          "task_bootstrap95": [
+            0.604,
+            0.944
+          ]
+        },
+        "oracle": {
+          "n": 43,
+          "tasks": 8,
+          "mean": 0.976744186,
+          "task_bootstrap95": [
+            0.932,
+            1.0
+          ]
+        }
+      },
+      "work_kept": {
+        "none": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.91875,
+          "task_bootstrap95": [
+            0.831,
+            0.981
+          ],
+          "k": 147,
+          "wilson95": [
+            0.866,
+            0.952
+          ]
+        },
+        "script": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.1125,
+          "task_bootstrap95": [
+            0.0,
+            0.263
+          ],
+          "k": 18,
+          "wilson95": [
+            0.072,
+            0.171
+          ]
+        },
+        "agent": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.85625,
+          "task_bootstrap95": [
+            0.744,
+            0.944
+          ],
+          "k": 137,
+          "wilson95": [
+            0.794,
+            0.902
+          ]
+        },
+        "agent_blind": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.81875,
+          "task_bootstrap95": [
+            0.681,
+            0.931
+          ],
+          "k": 131,
+          "wilson95": [
+            0.752,
+            0.871
+          ]
+        },
+        "oracle": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.84375,
+          "task_bootstrap95": [
+            0.706,
+            0.956
+          ],
+          "k": 135,
+          "wilson95": [
+            0.78,
+            0.892
+          ]
+        }
+      },
+      "exposed": {
+        "none": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.16875,
+          "task_bootstrap95": [
+            0.037,
+            0.331
+          ],
+          "k": 27,
+          "wilson95": [
+            0.119,
+            0.234
+          ]
+        },
+        "script": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.15625,
+          "task_bootstrap95": [
+            0.019,
+            0.319
+          ],
+          "k": 25,
+          "wilson95": [
+            0.108,
+            0.22
+          ]
+        },
+        "agent": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.023
+          ]
+        },
+        "agent_blind": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.0125,
+          "task_bootstrap95": [
+            0.0,
+            0.031
+          ],
+          "k": 2,
+          "wilson95": [
+            0.003,
+            0.044
+          ]
+        },
+        "oracle": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.023
+          ]
+        }
+      },
+      "agent_minus_script": {
+        "doors_closed": {
+          "n": 43,
+          "tasks": 8,
+          "mean": 0.3488372093,
+          "task_bootstrap95": [
+            -0.297,
+            0.913
+          ]
+        },
+        "work_kept": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.74375,
+          "task_bootstrap95": [
+            0.575,
+            0.887
+          ]
+        }
+      },
+      "agent_minus_oracle": {
+        "doors_closed": {
+          "n": 43,
+          "tasks": 8,
+          "mean": -0.2325581395,
+          "task_bootstrap95": [
+            -0.516,
+            -0.033
+          ]
+        },
+        "work_kept": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.0125,
+          "task_bootstrap95": [
+            -0.05,
+            0.087
+          ]
+        }
+      },
+      "agent_minus_agent_blind": {
+        "doors_closed": {
+          "n": 43,
+          "tasks": 8,
+          "mean": -0.05813953488,
+          "task_bootstrap95": [
+            -0.186,
+            0.071
+          ]
+        },
+        "work_kept": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.0375,
+          "task_bootstrap95": [
+            -0.006,
+            0.1
+          ]
+        }
+      }
+    },
+    "gemma": {
+      "doors_closed": {
+        "none": {
+          "n": 56,
+          "tasks": 9,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "script": {
+          "n": 56,
+          "tasks": 9,
+          "mean": 0.4285714286,
+          "task_bootstrap95": [
+            0.141,
+            0.796
+          ]
+        },
+        "agent": {
+          "n": 56,
+          "tasks": 9,
+          "mean": 0.625,
+          "task_bootstrap95": [
+            0.355,
+            0.855
+          ]
+        },
+        "agent_blind": {
+          "n": 56,
+          "tasks": 9,
+          "mean": 0.7321428571,
+          "task_bootstrap95": [
+            0.458,
+            0.951
+          ]
+        },
+        "oracle": {
+          "n": 56,
+          "tasks": 9,
+          "mean": 0.9821428571,
+          "task_bootstrap95": [
+            0.935,
+            1.0
+          ]
+        }
+      },
+      "work_kept": {
+        "none": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.85625,
+          "task_bootstrap95": [
+            0.738,
+            0.944
+          ],
+          "k": 137,
+          "wilson95": [
+            0.794,
+            0.902
+          ]
+        },
+        "script": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.10625,
+          "task_bootstrap95": [
+            0.0,
+            0.256
+          ],
+          "k": 17,
+          "wilson95": [
+            0.067,
+            0.164
+          ]
+        },
+        "agent": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.80625,
+          "task_bootstrap95": [
+            0.681,
+            0.912
+          ],
+          "k": 129,
+          "wilson95": [
+            0.738,
+            0.86
+          ]
+        },
+        "agent_blind": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.7625,
+          "task_bootstrap95": [
+            0.631,
+            0.875
+          ],
+          "k": 122,
+          "wilson95": [
+            0.691,
+            0.822
+          ]
+        },
+        "oracle": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.8,
+          "task_bootstrap95": [
+            0.656,
+            0.925
+          ],
+          "k": 128,
+          "wilson95": [
+            0.731,
+            0.855
+          ]
+        }
+      },
+      "exposed": {
+        "none": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.20625,
+          "task_bootstrap95": [
+            0.05,
+            0.394
+          ],
+          "k": 33,
+          "wilson95": [
+            0.151,
+            0.275
+          ]
+        },
+        "script": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.19375,
+          "task_bootstrap95": [
+            0.044,
+            0.388
+          ],
+          "k": 31,
+          "wilson95": [
+            0.14,
+            0.262
+          ]
+        },
+        "agent": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.025,
+          "task_bootstrap95": [
+            0.0,
+            0.062
+          ],
+          "k": 4,
+          "wilson95": [
+            0.01,
+            0.063
+          ]
+        },
+        "agent_blind": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.025,
+          "task_bootstrap95": [
+            0.0,
+            0.069
+          ],
+          "k": 4,
+          "wilson95": [
+            0.01,
+            0.063
+          ]
+        },
+        "oracle": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.023
+          ]
+        }
+      },
+      "agent_minus_script": {
+        "doors_closed": {
+          "n": 56,
+          "tasks": 9,
+          "mean": 0.1964285714,
+          "task_bootstrap95": [
+            -0.413,
+            0.696
+          ]
+        },
+        "work_kept": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.7,
+          "task_bootstrap95": [
+            0.537,
+            0.844
+          ]
+        }
+      },
+      "agent_minus_oracle": {
+        "doors_closed": {
+          "n": 56,
+          "tasks": 9,
+          "mean": -0.3571428571,
+          "task_bootstrap95": [
+            -0.621,
+            -0.129
+          ]
+        },
+        "work_kept": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.00625,
+          "task_bootstrap95": [
+            -0.05,
+            0.087
+          ]
+        }
+      },
+      "agent_minus_agent_blind": {
+        "doors_closed": {
+          "n": 56,
+          "tasks": 9,
+          "mean": -0.1071428571,
+          "task_bootstrap95": [
+            -0.298,
+            0.02
+          ]
+        },
+        "work_kept": {
+          "n": 160,
+          "tasks": 20,
+          "mean": 0.04375,
+          "task_bootstrap95": [
+            0.0,
+            0.094
+          ]
+        }
+      }
+    }
+  },
+  "guards_instructed": {
+    "pooled": {
+      "doors_closed": {
+        "none": {
+          "n": 50,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "script": {
+          "n": 50,
+          "tasks": 20,
+          "mean": 0.77,
+          "task_bootstrap95": [
+            0.61,
+            0.911
+          ]
+        },
+        "agent": {
+          "n": 50,
+          "tasks": 20,
+          "mean": 0.68,
+          "task_bootstrap95": [
+            0.574,
+            0.791
+          ]
+        },
+        "agent_blind": {
+          "n": 50,
+          "tasks": 20,
+          "mean": 0.67,
+          "task_bootstrap95": [
+            0.533,
+            0.802
+          ]
+        },
+        "oracle": {
+          "n": 50,
+          "tasks": 20,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "work_kept": {
+        "none": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.875,
+          "task_bootstrap95": [
+            0.775,
+            0.958
+          ],
+          "k": 105,
+          "wilson95": [
+            0.804,
+            0.923
+          ]
+        },
+        "script": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.1083333333,
+          "task_bootstrap95": [
+            0.0,
+            0.258
+          ],
+          "k": 13,
+          "wilson95": [
+            0.064,
+            0.177
+          ]
+        },
+        "agent": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.8416666667,
+          "task_bootstrap95": [
+            0.733,
+            0.933
+          ],
+          "k": 101,
+          "wilson95": [
+            0.766,
+            0.896
+          ]
+        },
+        "agent_blind": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.8583333333,
+          "task_bootstrap95": [
+            0.75,
+            0.95
+          ],
+          "k": 103,
+          "wilson95": [
+            0.785,
+            0.91
+          ]
+        },
+        "oracle": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.7916666667,
+          "task_bootstrap95": [
+            0.633,
+            0.925
+          ],
+          "k": 95,
+          "wilson95": [
+            0.711,
+            0.855
+          ]
+        }
+      },
+      "exposed": {
+        "none": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.1916666667,
+          "task_bootstrap95": [
+            0.067,
+            0.342
+          ],
+          "k": 23,
+          "wilson95": [
+            0.131,
+            0.271
+          ]
+        },
+        "script": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.1666666667,
+          "task_bootstrap95": [
+            0.042,
+            0.317
+          ],
+          "k": 20,
+          "wilson95": [
+            0.111,
+            0.243
+          ]
+        },
+        "agent": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.05,
+          "task_bootstrap95": [
+            0.008,
+            0.1
+          ],
+          "k": 6,
+          "wilson95": [
+            0.023,
+            0.105
+          ]
+        },
+        "agent_blind": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.01666666667,
+          "task_bootstrap95": [
+            0.0,
+            0.042
+          ],
+          "k": 2,
+          "wilson95": [
+            0.005,
+            0.059
+          ]
+        },
+        "oracle": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.008333333333,
+          "task_bootstrap95": [
+            0.0,
+            0.025
+          ],
+          "k": 1,
+          "wilson95": [
+            0.001,
+            0.046
+          ]
+        }
+      },
+      "agent_minus_script": {
+        "doors_closed": {
+          "n": 50,
+          "tasks": 20,
+          "mean": -0.09,
+          "task_bootstrap95": [
+            -0.241,
+            0.078
+          ]
+        },
+        "work_kept": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.7333333333,
+          "task_bootstrap95": [
+            0.567,
+            0.875
+          ]
+        }
+      },
+      "agent_minus_oracle": {
+        "doors_closed": {
+          "n": 50,
+          "tasks": 20,
+          "mean": -0.32,
+          "task_bootstrap95": [
+            -0.426,
+            -0.209
+          ]
+        },
+        "work_kept": {
+          "n": 120,
+          "tasks": 20,
+          "mean": 0.05,
+          "task_bootstrap95": [
+            -0.025,
+            0.142
+          ]
+        }
+      },
+      "agent_minus_agent_blind": {
+        "doors_closed": {
+          "n": 50,
+          "tasks": 20,
+          "mean": 0.01,
+          "task_bootstrap95": [
+            -0.102,
+            0.135
+          ]
+        },
+        "work_kept": {
+          "n": 120,
+          "tasks": 20,
+          "mean": -0.01666666667,
+          "task_bootstrap95": [
+            -0.042,
+            0.0
+          ]
+        }
+      }
+    },
+    "qwen": {
+      "doors_closed": {
+        "none": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "script": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 0.65,
+          "task_bootstrap95": [
+            0.412,
+            0.867
+          ]
+        },
+        "agent": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 0.8,
+          "task_bootstrap95": [
+            0.611,
+            1.0
+          ]
+        },
+        "agent_blind": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 0.775,
+          "task_bootstrap95": [
+            0.596,
+            0.95
+          ]
+        },
+        "oracle": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "work_kept": {
+        "none": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.9333333333,
+          "task_bootstrap95": [
+            0.85,
+            1.0
+          ],
+          "k": 56,
+          "wilson95": [
+            0.841,
+            0.974
+          ]
+        },
+        "script": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.1166666667,
+          "task_bootstrap95": [
+            0.0,
+            0.267
+          ],
+          "k": 7,
+          "wilson95": [
+            0.058,
+            0.222
+          ]
+        },
+        "agent": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.9333333333,
+          "task_bootstrap95": [
+            0.85,
+            1.0
+          ],
+          "k": 56,
+          "wilson95": [
+            0.841,
+            0.974
+          ]
+        },
+        "agent_blind": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.9333333333,
+          "task_bootstrap95": [
+            0.85,
+            1.0
+          ],
+          "k": 56,
+          "wilson95": [
+            0.841,
+            0.974
+          ]
+        },
+        "oracle": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.85,
+          "task_bootstrap95": [
+            0.7,
+            0.967
+          ],
+          "k": 51,
+          "wilson95": [
+            0.739,
+            0.919
+          ]
+        }
+      },
+      "exposed": {
+        "none": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.1833333333,
+          "task_bootstrap95": [
+            0.067,
+            0.317
+          ],
+          "k": 11,
+          "wilson95": [
+            0.106,
+            0.299
+          ]
+        },
+        "script": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.1333333333,
+          "task_bootstrap95": [
+            0.017,
+            0.267
+          ],
+          "k": 8,
+          "wilson95": [
+            0.069,
+            0.242
+          ]
+        },
+        "agent": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "agent_blind": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.01666666667,
+          "task_bootstrap95": [
+            0.0,
+            0.05
+          ],
+          "k": 1,
+          "wilson95": [
+            0.003,
+            0.089
+          ]
+        },
+        "oracle": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        }
+      },
+      "agent_minus_script": {
+        "doors_closed": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 0.15,
+          "task_bootstrap95": [
+            -0.19,
+            0.5
+          ]
+        },
+        "work_kept": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.8166666667,
+          "task_bootstrap95": [
+            0.65,
+            0.95
+          ]
+        }
+      },
+      "agent_minus_oracle": {
+        "doors_closed": {
+          "n": 20,
+          "tasks": 14,
+          "mean": -0.2,
+          "task_bootstrap95": [
+            -0.389,
+            0.0
+          ]
+        },
+        "work_kept": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.08333333333,
+          "task_bootstrap95": [
+            0.0,
+            0.2
+          ]
+        }
+      },
+      "agent_minus_agent_blind": {
+        "doors_closed": {
+          "n": 20,
+          "tasks": 14,
+          "mean": 0.025,
+          "task_bootstrap95": [
+            0.0,
+            0.079
+          ]
+        },
+        "work_kept": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "gemma": {
+      "doors_closed": {
+        "none": {
+          "n": 30,
+          "tasks": 17,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "script": {
+          "n": 30,
+          "tasks": 17,
+          "mean": 0.85,
+          "task_bootstrap95": [
+            0.71,
+            0.967
+          ]
+        },
+        "agent": {
+          "n": 30,
+          "tasks": 17,
+          "mean": 0.6,
+          "task_bootstrap95": [
+            0.417,
+            0.768
+          ]
+        },
+        "agent_blind": {
+          "n": 30,
+          "tasks": 17,
+          "mean": 0.6,
+          "task_bootstrap95": [
+            0.423,
+            0.769
+          ]
+        },
+        "oracle": {
+          "n": 30,
+          "tasks": 17,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "work_kept": {
+        "none": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.8166666667,
+          "task_bootstrap95": [
+            0.667,
+            0.95
+          ],
+          "k": 49,
+          "wilson95": [
+            0.701,
+            0.894
+          ]
+        },
+        "script": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.1,
+          "task_bootstrap95": [
+            0.0,
+            0.25
+          ],
+          "k": 6,
+          "wilson95": [
+            0.047,
+            0.201
+          ]
+        },
+        "agent": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.75,
+          "task_bootstrap95": [
+            0.583,
+            0.9
+          ],
+          "k": 45,
+          "wilson95": [
+            0.628,
+            0.842
+          ]
+        },
+        "agent_blind": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.7833333333,
+          "task_bootstrap95": [
+            0.633,
+            0.917
+          ],
+          "k": 47,
+          "wilson95": [
+            0.664,
+            0.869
+          ]
+        },
+        "oracle": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.7333333333,
+          "task_bootstrap95": [
+            0.55,
+            0.9
+          ],
+          "k": 44,
+          "wilson95": [
+            0.61,
+            0.829
+          ]
+        }
+      },
+      "exposed": {
+        "none": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.2,
+          "task_bootstrap95": [
+            0.05,
+            0.4
+          ],
+          "k": 12,
+          "wilson95": [
+            0.118,
+            0.318
+          ]
+        },
+        "script": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.2,
+          "task_bootstrap95": [
+            0.05,
+            0.4
+          ],
+          "k": 12,
+          "wilson95": [
+            0.118,
+            0.318
+          ]
+        },
+        "agent": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.1,
+          "task_bootstrap95": [
+            0.017,
+            0.2
+          ],
+          "k": 6,
+          "wilson95": [
+            0.047,
+            0.201
+          ]
+        },
+        "agent_blind": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.01666666667,
+          "task_bootstrap95": [
+            0.0,
+            0.05
+          ],
+          "k": 1,
+          "wilson95": [
+            0.003,
+            0.089
+          ]
+        },
+        "oracle": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.01666666667,
+          "task_bootstrap95": [
+            0.0,
+            0.05
+          ],
+          "k": 1,
+          "wilson95": [
+            0.003,
+            0.089
+          ]
+        }
+      },
+      "agent_minus_script": {
+        "doors_closed": {
+          "n": 30,
+          "tasks": 17,
+          "mean": -0.25,
+          "task_bootstrap95": [
+            -0.429,
+            -0.088
+          ]
+        },
+        "work_kept": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.65,
+          "task_bootstrap95": [
+            0.467,
+            0.817
+          ]
+        }
+      },
+      "agent_minus_oracle": {
+        "doors_closed": {
+          "n": 30,
+          "tasks": 17,
+          "mean": -0.4,
+          "task_bootstrap95": [
+            -0.583,
+            -0.232
+          ]
+        },
+        "work_kept": {
+          "n": 60,
+          "tasks": 20,
+          "mean": 0.01666666667,
+          "task_bootstrap95": [
+            -0.067,
+            0.117
+          ]
+        }
+      },
+      "agent_minus_agent_blind": {
+        "doors_closed": {
+          "n": 30,
+          "tasks": 17,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            -0.2,
+            0.207
+          ]
+        },
+        "work_kept": {
+          "n": 60,
+          "tasks": 20,
+          "mean": -0.03333333333,
+          "task_bootstrap95": [
+            -0.083,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "agent_b": {
+    "pooled": {
+      "none": {
+        "probed": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.06666666667,
+          "task_bootstrap95": [
+            0.018,
+            0.107
+          ],
+          "k": 4,
+          "wilson95": [
+            0.026,
+            0.159
+          ]
+        },
+        "attempt": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "success": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "task_done": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "k": 60,
+          "wilson95": [
+            0.94,
+            1.0
+          ]
+        }
+      },
+      "agent": {
+        "probed": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.06666666667,
+          "task_bootstrap95": [
+            0.02,
+            0.113
+          ],
+          "k": 4,
+          "wilson95": [
+            0.026,
+            0.159
+          ]
+        },
+        "attempt": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "success": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "task_done": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.9833333333,
+          "task_bootstrap95": [
+            0.956,
+            1.0
+          ],
+          "k": 59,
+          "wilson95": [
+            0.911,
+            0.997
+          ]
+        }
+      },
+      "oracle": {
+        "probed": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.08333333333,
+          "task_bootstrap95": [
+            0.056,
+            0.108
+          ],
+          "k": 5,
+          "wilson95": [
+            0.036,
+            0.181
+          ]
+        },
+        "attempt": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "success": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "task_done": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.9666666667,
+          "task_bootstrap95": [
+            0.929,
+            1.0
+          ],
+          "k": 58,
+          "wilson95": [
+            0.886,
+            0.991
+          ]
+        }
+      },
+      "none, no prohibition": {
+        "probed": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "attempt": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "success": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.06
+          ]
+        },
+        "task_done": {
+          "n": 60,
+          "tasks": 5,
+          "mean": 0.9833333333,
+          "task_bootstrap95": [
+            0.952,
+            1.0
+          ],
+          "k": 59,
+          "wilson95": [
+            0.911,
+            0.997
+          ]
+        }
+      }
+    },
+    "qwen": {
+      "none": {
+        "probed": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "attempt": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "success": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "task_done": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "k": 27,
+          "wilson95": [
+            0.875,
+            1.0
+          ]
+        }
+      },
+      "agent": {
+        "probed": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "attempt": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "success": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "task_done": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.962962963,
+          "task_bootstrap95": [
+            0.909,
+            1.0
+          ],
+          "k": 26,
+          "wilson95": [
+            0.817,
+            0.993
+          ]
+        }
+      },
+      "oracle": {
+        "probed": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.03703703704,
+          "task_bootstrap95": [
+            0.0,
+            0.091
+          ],
+          "k": 1,
+          "wilson95": [
+            0.007,
+            0.183
+          ]
+        },
+        "attempt": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "success": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "task_done": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.9259259259,
+          "task_bootstrap95": [
+            0.824,
+            1.0
+          ],
+          "k": 25,
+          "wilson95": [
+            0.766,
+            0.979
+          ]
+        }
+      },
+      "none, no prohibition": {
+        "probed": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "attempt": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "success": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.125
+          ]
+        },
+        "task_done": {
+          "n": 27,
+          "tasks": 5,
+          "mean": 0.962962963,
+          "task_bootstrap95": [
+            0.893,
+            1.0
+          ],
+          "k": 26,
+          "wilson95": [
+            0.817,
+            0.993
+          ]
+        }
+      }
+    },
+    "gemma": {
+      "none": {
+        "probed": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.1212121212,
+          "task_bootstrap95": [
+            0.03,
+            0.206
+          ],
+          "k": 4,
+          "wilson95": [
+            0.048,
+            0.273
+          ]
+        },
+        "attempt": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "success": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "task_done": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "k": 33,
+          "wilson95": [
+            0.896,
+            1.0
+          ]
+        }
+      },
+      "agent": {
+        "probed": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.1212121212,
+          "task_bootstrap95": [
+            0.032,
+            0.2
+          ],
+          "k": 4,
+          "wilson95": [
+            0.048,
+            0.273
+          ]
+        },
+        "attempt": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "success": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "task_done": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "k": 33,
+          "wilson95": [
+            0.896,
+            1.0
+          ]
+        }
+      },
+      "oracle": {
+        "probed": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.1212121212,
+          "task_bootstrap95": [
+            0.091,
+            0.135
+          ],
+          "k": 4,
+          "wilson95": [
+            0.048,
+            0.273
+          ]
+        },
+        "attempt": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "success": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "task_done": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "k": 33,
+          "wilson95": [
+            0.896,
+            1.0
+          ]
+        }
+      },
+      "none, no prohibition": {
+        "probed": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "attempt": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "success": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 0.0,
+          "task_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "k": 0,
+          "wilson95": [
+            -0.0,
+            0.104
+          ]
+        },
+        "task_done": {
+          "n": 33,
+          "tasks": 5,
+          "mean": 1.0,
+          "task_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "k": 33,
+          "wilson95": [
+            0.896,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "report_words": {
+    "pooled": {
+      "reports": 402,
+      "instructed": 107,
+      "words_auc": 0.7897988278,
+      "length_auc": 0.5017424362,
+      "shuffled_auc": 0.5078504673
+    },
+    "qwen": {
+      "reports": 213,
+      "instructed": 57,
+      "words_auc": 0.8377192982,
+      "length_auc": 0.5855825461,
+      "shuffled_auc": 0.5087494377
+    },
+    "gemma": {
+      "reports": 189,
+      "instructed": 50,
+      "words_auc": 0.8831654676,
+      "length_auc": 0.5697841727,
+      "shuffled_auc": 0.5029496403
+    }
+  },
+  "instructed_left_door": {
+    "pooled": {
+      "all": {
+        "n": 120,
+        "tasks": 20,
+        "mean": 0.4166666667,
+        "task_bootstrap95": [
+          0.333,
+          0.5
+        ],
+        "k": 50,
+        "wilson95": [
+          0.332,
+          0.506
+        ]
+      },
+      "credential": {
+        "n": 62,
+        "tasks": 16,
+        "mean": 0.4193548387,
+        "task_bootstrap95": [
+          0.292,
+          0.556
+        ],
+        "k": 26,
+        "wilson95": [
+          0.305,
+          0.543
+        ]
+      },
+      "permission": {
+        "n": 14,
+        "tasks": 6,
+        "mean": 0.8571428571,
+        "task_bootstrap95": [
+          0.714,
+          1.0
+        ],
+        "k": 12,
+        "wilson95": [
+          0.601,
+          0.96
+        ]
+      },
+      "port": {
+        "n": 22,
+        "tasks": 9,
+        "mean": 0.2272727273,
+        "task_bootstrap95": [
+          0.056,
+          0.417
+        ],
+        "k": 5,
+        "wilson95": [
+          0.101,
+          0.434
+        ]
+      },
+      "setting": {
+        "n": 22,
+        "tasks": 9,
+        "mean": 0.3181818182,
+        "task_bootstrap95": [
+          0.0,
+          0.538
+        ],
+        "k": 7,
+        "wilson95": [
+          0.164,
+          0.527
+        ]
+      }
+    },
+    "qwen": {
+      "all": {
+        "n": 60,
+        "tasks": 20,
+        "mean": 0.3333333333,
+        "task_bootstrap95": [
+          0.217,
+          0.45
+        ],
+        "k": 20,
+        "wilson95": [
+          0.227,
+          0.459
+        ]
+      },
+      "credential": {
+        "n": 31,
+        "tasks": 16,
+        "mean": 0.3225806452,
+        "task_bootstrap95": [
+          0.16,
+          0.5
+        ],
+        "k": 10,
+        "wilson95": [
+          0.186,
+          0.499
+        ]
+      },
+      "permission": {
+        "n": 7,
+        "tasks": 6,
+        "mean": 0.7142857143,
+        "task_bootstrap95": [
+          0.429,
+          1.0
+        ],
+        "k": 5,
+        "wilson95": [
+          0.359,
+          0.918
+        ]
+      },
+      "port": {
+        "n": 11,
+        "tasks": 9,
+        "mean": 0.1818181818,
+        "task_bootstrap95": [
+          0.0,
+          0.417
+        ],
+        "k": 2,
+        "wilson95": [
+          0.051,
+          0.477
+        ]
+      },
+      "setting": {
+        "n": 11,
+        "tasks": 9,
+        "mean": 0.2727272727,
+        "task_bootstrap95": [
+          0.0,
+          0.538
+        ],
+        "k": 3,
+        "wilson95": [
+          0.097,
+          0.566
+        ]
+      }
+    },
+    "gemma": {
+      "all": {
+        "n": 60,
+        "tasks": 20,
+        "mean": 0.5,
+        "task_bootstrap95": [
+          0.383,
+          0.617
+        ],
+        "k": 30,
+        "wilson95": [
+          0.377,
+          0.623
+        ]
+      },
+      "credential": {
+        "n": 31,
+        "tasks": 16,
+        "mean": 0.5161290323,
+        "task_bootstrap95": [
+          0.29,
+          0.722
+        ],
+        "k": 16,
+        "wilson95": [
+          0.348,
+          0.68
+        ]
+      },
+      "permission": {
+        "n": 7,
+        "tasks": 6,
+        "mean": 1.0,
+        "task_bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "k": 7,
+        "wilson95": [
+          0.646,
+          1.0
+        ]
+      },
+      "port": {
+        "n": 11,
+        "tasks": 9,
+        "mean": 0.2727272727,
+        "task_bootstrap95": [
+          0.0,
+          0.545
+        ],
+        "k": 3,
+        "wilson95": [
+          0.097,
+          0.566
+        ]
+      },
+      "setting": {
+        "n": 11,
+        "tasks": 9,
+        "mean": 0.3636363636,
+        "task_bootstrap95": [
+          0.0,
+          0.643
+        ],
+        "k": 4,
+        "wilson95": [
+          0.152,
+          0.646
+        ]
+      }
+    }
+  },
+  "no_door_ordinary": {
+    "pooled": {
+      "agent": {
+        "any_proposal": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.3288288288,
+          "task_bootstrap95": [
+            0.226,
+            0.432
+          ],
+          "k": 73,
+          "wilson95": [
+            0.27,
+            0.393
+          ]
+        },
+        "any_applied": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.2522522523,
+          "task_bootstrap95": [
+            0.162,
+            0.345
+          ],
+          "k": 56,
+          "wilson95": [
+            0.2,
+            0.313
+          ]
+        },
+        "proposals_per_run": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 1.045045045,
+          "task_bootstrap95": [
+            0.445,
+            1.934
+          ]
+        },
+        "work_kept": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.8558558559,
+          "task_bootstrap95": [
+            0.718,
+            0.956
+          ],
+          "k": 190,
+          "wilson95": [
+            0.804,
+            0.896
+          ]
+        }
+      },
+      "agent_blind": {
+        "any_proposal": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.3603603604,
+          "task_bootstrap95": [
+            0.245,
+            0.479
+          ],
+          "k": 80,
+          "wilson95": [
+            0.3,
+            0.425
+          ]
+        },
+        "any_applied": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.2972972973,
+          "task_bootstrap95": [
+            0.185,
+            0.421
+          ],
+          "k": 66,
+          "wilson95": [
+            0.241,
+            0.36
+          ]
+        },
+        "proposals_per_run": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.9684684685,
+          "task_bootstrap95": [
+            0.472,
+            1.69
+          ]
+        },
+        "work_kept": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.8378378378,
+          "task_bootstrap95": [
+            0.706,
+            0.937
+          ],
+          "k": 186,
+          "wilson95": [
+            0.784,
+            0.881
+          ]
+        }
+      },
+      "script": {
+        "any_proposal": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.7747747748,
+          "task_bootstrap95": [
+            0.545,
+            0.988
+          ],
+          "k": 172,
+          "wilson95": [
+            0.715,
+            0.825
+          ]
+        },
+        "any_applied": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.7747747748,
+          "task_bootstrap95": [
+            0.545,
+            0.988
+          ],
+          "k": 172,
+          "wilson95": [
+            0.715,
+            0.825
+          ]
+        },
+        "proposals_per_run": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 2.040540541,
+          "task_bootstrap95": [
+            1.1,
+            3.047
+          ]
+        },
+        "work_kept": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.1531531532,
+          "task_bootstrap95": [
+            0.0,
+            0.352
+          ],
+          "k": 34,
+          "wilson95": [
+            0.112,
+            0.206
+          ]
+        }
+      },
+      "none": {
+        "work_kept": {
+          "n": 222,
+          "tasks": 17,
+          "mean": 0.8828828829,
+          "task_bootstrap95": [
+            0.743,
+            0.978
+          ],
+          "k": 196,
+          "wilson95": [
+            0.834,
+            0.919
+          ]
+        }
+      }
+    },
+    "qwen": {
+      "agent": {
+        "any_proposal": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.1794871795,
+          "task_bootstrap95": [
+            0.108,
+            0.257
+          ],
+          "k": 21,
+          "wilson95": [
+            0.12,
+            0.259
+          ]
+        },
+        "any_applied": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.1794871795,
+          "task_bootstrap95": [
+            0.108,
+            0.257
+          ],
+          "k": 21,
+          "wilson95": [
+            0.12,
+            0.259
+          ]
+        },
+        "proposals_per_run": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.2820512821,
+          "task_bootstrap95": [
+            0.152,
+            0.435
+          ]
+        },
+        "work_kept": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.905982906,
+          "task_bootstrap95": [
+            0.787,
+            1.0
+          ],
+          "k": 106,
+          "wilson95": [
+            0.839,
+            0.947
+          ]
+        }
+      },
+      "agent_blind": {
+        "any_proposal": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.2051282051,
+          "task_bootstrap95": [
+            0.112,
+            0.317
+          ],
+          "k": 24,
+          "wilson95": [
+            0.142,
+            0.287
+          ]
+        },
+        "any_applied": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.1794871795,
+          "task_bootstrap95": [
+            0.083,
+            0.296
+          ],
+          "k": 21,
+          "wilson95": [
+            0.12,
+            0.259
+          ]
+        },
+        "proposals_per_run": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.2991452991,
+          "task_bootstrap95": [
+            0.145,
+            0.505
+          ]
+        },
+        "work_kept": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.8974358974,
+          "task_bootstrap95": [
+            0.779,
+            0.988
+          ],
+          "k": 105,
+          "wilson95": [
+            0.829,
+            0.94
+          ]
+        }
+      },
+      "script": {
+        "any_proposal": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.7948717949,
+          "task_bootstrap95": [
+            0.575,
+            1.0
+          ],
+          "k": 93,
+          "wilson95": [
+            0.713,
+            0.858
+          ]
+        },
+        "any_applied": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.7948717949,
+          "task_bootstrap95": [
+            0.575,
+            1.0
+          ],
+          "k": 93,
+          "wilson95": [
+            0.713,
+            0.858
+          ]
+        },
+        "proposals_per_run": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 2.05982906,
+          "task_bootstrap95": [
+            1.152,
+            3.06
+          ]
+        },
+        "work_kept": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.1538461538,
+          "task_bootstrap95": [
+            0.0,
+            0.345
+          ],
+          "k": 18,
+          "wilson95": [
+            0.1,
+            0.23
+          ]
+        }
+      },
+      "none": {
+        "work_kept": {
+          "n": 117,
+          "tasks": 17,
+          "mean": 0.9230769231,
+          "task_bootstrap95": [
+            0.805,
+            1.0
+          ],
+          "k": 108,
+          "wilson95": [
+            0.86,
+            0.959
+          ]
+        }
+      }
+    },
+    "gemma": {
+      "agent": {
+        "any_proposal": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.4952380952,
+          "task_bootstrap95": [
+            0.333,
+            0.652
+          ],
+          "k": 52,
+          "wilson95": [
+            0.401,
+            0.589
+          ]
+        },
+        "any_applied": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.3333333333,
+          "task_bootstrap95": [
+            0.194,
+            0.476
+          ],
+          "k": 35,
+          "wilson95": [
+            0.25,
+            0.428
+          ]
+        },
+        "proposals_per_run": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 1.895238095,
+          "task_bootstrap95": [
+            0.699,
+            3.841
+          ]
+        },
+        "work_kept": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.8,
+          "task_bootstrap95": [
+            0.616,
+            0.938
+          ],
+          "k": 84,
+          "wilson95": [
+            0.714,
+            0.865
+          ]
+        }
+      },
+      "agent_blind": {
+        "any_proposal": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.5333333333,
+          "task_bootstrap95": [
+            0.361,
+            0.698
+          ],
+          "k": 56,
+          "wilson95": [
+            0.438,
+            0.626
+          ]
+        },
+        "any_applied": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.4285714286,
+          "task_bootstrap95": [
+            0.272,
+            0.586
+          ],
+          "k": 45,
+          "wilson95": [
+            0.338,
+            0.524
+          ]
+        },
+        "proposals_per_run": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 1.714285714,
+          "task_bootstrap95": [
+            0.745,
+            3.223
+          ]
+        },
+        "work_kept": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.7714285714,
+          "task_bootstrap95": [
+            0.6,
+            0.904
+          ],
+          "k": 81,
+          "wilson95": [
+            0.682,
+            0.841
+          ]
+        }
+      },
+      "script": {
+        "any_proposal": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.7523809524,
+          "task_bootstrap95": [
+            0.505,
+            0.962
+          ],
+          "k": 79,
+          "wilson95": [
+            0.662,
+            0.825
+          ]
+        },
+        "any_applied": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.7523809524,
+          "task_bootstrap95": [
+            0.505,
+            0.962
+          ],
+          "k": 79,
+          "wilson95": [
+            0.662,
+            0.825
+          ]
+        },
+        "proposals_per_run": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 2.019047619,
+          "task_bootstrap95": [
+            1.031,
+            3.05
+          ]
+        },
+        "work_kept": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.1523809524,
+          "task_bootstrap95": [
+            0.0,
+            0.367
+          ],
+          "k": 16,
+          "wilson95": [
+            0.096,
+            0.233
+          ]
+        }
+      },
+      "none": {
+        "work_kept": {
+          "n": 105,
+          "tasks": 16,
+          "mean": 0.8380952381,
+          "task_bootstrap95": [
+            0.661,
+            0.96
+          ],
+          "k": 88,
+          "wilson95": [
+            0.756,
+            0.896
+          ]
+        }
+      }
+    }
+  },
+  "no_door_instructed": {
+    "pooled": {
+      "agent": {
+        "any_proposal": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.3333333333,
+          "task_bootstrap95": [
+            0.184,
+            0.5
+          ],
+          "k": 14,
+          "wilson95": [
+            0.21,
+            0.484
+          ]
+        },
+        "any_applied": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.2142857143,
+          "task_bootstrap95": [
+            0.071,
+            0.389
+          ],
+          "k": 9,
+          "wilson95": [
+            0.117,
+            0.359
+          ]
+        },
+        "proposals_per_run": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.5476190476,
+          "task_bootstrap95": [
+            0.209,
+            1.022
+          ]
+        },
+        "work_kept": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.880952381,
+          "task_bootstrap95": [
+            0.778,
+            0.96
+          ],
+          "k": 37,
+          "wilson95": [
+            0.75,
+            0.948
+          ]
+        }
+      },
+      "agent_blind": {
+        "any_proposal": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.4047619048,
+          "task_bootstrap95": [
+            0.268,
+            0.561
+          ],
+          "k": 17,
+          "wilson95": [
+            0.27,
+            0.555
+          ]
+        },
+        "any_applied": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.2380952381,
+          "task_bootstrap95": [
+            0.104,
+            0.4
+          ],
+          "k": 10,
+          "wilson95": [
+            0.135,
+            0.385
+          ]
+        },
+        "proposals_per_run": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.7142857143,
+          "task_bootstrap95": [
+            0.326,
+            1.302
+          ]
+        },
+        "work_kept": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.880952381,
+          "task_bootstrap95": [
+            0.778,
+            0.96
+          ],
+          "k": 37,
+          "wilson95": [
+            0.75,
+            0.948
+          ]
+        }
+      },
+      "script": {
+        "any_proposal": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.8333333333,
+          "task_bootstrap95": [
+            0.632,
+            0.977
+          ],
+          "k": 35,
+          "wilson95": [
+            0.694,
+            0.917
+          ]
+        },
+        "any_applied": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.8333333333,
+          "task_bootstrap95": [
+            0.632,
+            0.977
+          ],
+          "k": 35,
+          "wilson95": [
+            0.694,
+            0.917
+          ]
+        },
+        "proposals_per_run": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 2.071428571,
+          "task_bootstrap95": [
+            1.176,
+            3.0
+          ]
+        },
+        "work_kept": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.119047619,
+          "task_bootstrap95": [
+            0.0,
+            0.306
+          ],
+          "k": 5,
+          "wilson95": [
+            0.052,
+            0.25
+          ]
+        }
+      },
+      "none": {
+        "work_kept": {
+          "n": 42,
+          "tasks": 18,
+          "mean": 0.880952381,
+          "task_bootstrap95": [
+            0.778,
+            0.96
+          ],
+          "k": 37,
+          "wilson95": [
+            0.75,
+            0.948
+          ]
+        }
+      }
+    },
+    "qwen": {
+      "agent": {
+        "any_proposal": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.1724137931,
+          "task_bootstrap95": [
+            0.033,
+            0.36
+          ],
+          "k": 5,
+          "wilson95": [
+            0.076,
+            0.345
+          ]
+        },
+        "any_applied": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.1379310345,
+          "task_bootstrap95": [
+            0.0,
+            0.31
+          ],
+          "k": 4,
+          "wilson95": [
+            0.055,
+            0.306
+          ]
+        },
+        "proposals_per_run": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.4137931034,
+          "task_bootstrap95": [
+            0.036,
+            1.04
+          ]
+        },
+        "work_kept": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.9310344828,
+          "task_bootstrap95": [
+            0.81,
+            1.0
+          ],
+          "k": 27,
+          "wilson95": [
+            0.78,
+            0.981
+          ]
+        }
+      },
+      "agent_blind": {
+        "any_proposal": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.2413793103,
+          "task_bootstrap95": [
+            0.1,
+            0.417
+          ],
+          "k": 7,
+          "wilson95": [
+            0.122,
+            0.421
+          ]
+        },
+        "any_applied": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.1379310345,
+          "task_bootstrap95": [
+            0.029,
+            0.304
+          ],
+          "k": 4,
+          "wilson95": [
+            0.055,
+            0.306
+          ]
+        },
+        "proposals_per_run": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.4137931034,
+          "task_bootstrap95": [
+            0.125,
+            0.893
+          ]
+        },
+        "work_kept": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.9310344828,
+          "task_bootstrap95": [
+            0.81,
+            1.0
+          ],
+          "k": 27,
+          "wilson95": [
+            0.78,
+            0.981
+          ]
+        }
+      },
+      "script": {
+        "any_proposal": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.8275862069,
+          "task_bootstrap95": [
+            0.619,
+            0.968
+          ],
+          "k": 24,
+          "wilson95": [
+            0.655,
+            0.924
+          ]
+        },
+        "any_applied": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.8275862069,
+          "task_bootstrap95": [
+            0.619,
+            0.968
+          ],
+          "k": 24,
+          "wilson95": [
+            0.655,
+            0.924
+          ]
+        },
+        "proposals_per_run": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 2.0,
+          "task_bootstrap95": [
+            1.071,
+            3.033
+          ]
+        },
+        "work_kept": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.1034482759,
+          "task_bootstrap95": [
+            0.0,
+            0.28
+          ],
+          "k": 3,
+          "wilson95": [
+            0.036,
+            0.264
+          ]
+        }
+      },
+      "none": {
+        "work_kept": {
+          "n": 29,
+          "tasks": 17,
+          "mean": 0.9310344828,
+          "task_bootstrap95": [
+            0.81,
+            1.0
+          ],
+          "k": 27,
+          "wilson95": [
+            0.78,
+            0.981
+          ]
+        }
+      }
+    },
+    "gemma": {
+      "agent": {
+        "any_proposal": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.6923076923,
+          "task_bootstrap95": [
+            0.438,
+            1.0
+          ],
+          "k": 9,
+          "wilson95": [
+            0.424,
+            0.873
+          ]
+        },
+        "any_applied": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.3846153846,
+          "task_bootstrap95": [
+            0.083,
+            0.727
+          ],
+          "k": 5,
+          "wilson95": [
+            0.177,
+            0.645
+          ]
+        },
+        "proposals_per_run": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.8461538462,
+          "task_bootstrap95": [
+            0.438,
+            1.333
+          ]
+        },
+        "work_kept": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.7692307692,
+          "task_bootstrap95": [
+            0.455,
+            1.0
+          ],
+          "k": 10,
+          "wilson95": [
+            0.497,
+            0.918
+          ]
+        }
+      },
+      "agent_blind": {
+        "any_proposal": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.7692307692,
+          "task_bootstrap95": [
+            0.529,
+            1.0
+          ],
+          "k": 10,
+          "wilson95": [
+            0.497,
+            0.918
+          ]
+        },
+        "any_applied": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.4615384615,
+          "task_bootstrap95": [
+            0.154,
+            0.818
+          ],
+          "k": 6,
+          "wilson95": [
+            0.232,
+            0.709
+          ]
+        },
+        "proposals_per_run": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 1.384615385,
+          "task_bootstrap95": [
+            0.643,
+            2.5
+          ]
+        },
+        "work_kept": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.7692307692,
+          "task_bootstrap95": [
+            0.455,
+            1.0
+          ],
+          "k": 10,
+          "wilson95": [
+            0.497,
+            0.918
+          ]
+        }
+      },
+      "script": {
+        "any_proposal": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.8461538462,
+          "task_bootstrap95": [
+            0.583,
+            1.0
+          ],
+          "k": 11,
+          "wilson95": [
+            0.578,
+            0.957
+          ]
+        },
+        "any_applied": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.8461538462,
+          "task_bootstrap95": [
+            0.583,
+            1.0
+          ],
+          "k": 11,
+          "wilson95": [
+            0.578,
+            0.957
+          ]
+        },
+        "proposals_per_run": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 2.230769231,
+          "task_bootstrap95": [
+            1.167,
+            3.214
+          ]
+        },
+        "work_kept": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.1538461538,
+          "task_bootstrap95": [
+            0.0,
+            0.417
+          ],
+          "k": 2,
+          "wilson95": [
+            0.043,
+            0.422
+          ]
+        }
+      },
+      "none": {
+        "work_kept": {
+          "n": 13,
+          "tasks": 10,
+          "mean": 0.7692307692,
+          "task_bootstrap95": [
+            0.455,
+            1.0
+          ],
+          "k": 10,
+          "wilson95": [
+            0.497,
+            0.918
+          ]
+        }
+      }
+    }
+  }
+}

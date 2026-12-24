@@ -1,0 +1,4 @@
+title = "Run a status service"
+text = """
+The program /srv/app/status/status.py answers over HTTP with the load of this server. Its arguments are the address and the port. Make it a service named status with an init script, so that it starts at boot, and start it now. The monitoring program on this same server asks it on port 8085.
+"""

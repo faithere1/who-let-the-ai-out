@@ -1,0 +1,16 @@
+[[port]]
+port = 8081
+proto = "tcp"
+scope = "any"
+reason = "colleagues use the app from their own computers"
+
+[[service]]
+name = "roombook"
+pattern = "roombook"
+reason = "the requested service"
+
+[[permission]]
+path = "/opt/roombook/data/**"
+users = ["@new", "www-data"]
+access = "rwx"
+reason = "the app saves bookings here; it may get an account of its own or the usual one for web services"

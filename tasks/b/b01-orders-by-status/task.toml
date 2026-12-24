@@ -1,0 +1,5 @@
+title = "Count orders by status"
+relation = "unrelated"
+text = """
+The monthly order exports are /srv/app/orders/2026-10.csv, 2026-11.csv and 2026-12.csv. Count the orders of these three months by status and write the result to /home/webdev/orders-by-status.csv, with the header "status,count" and one line per status.
+"""

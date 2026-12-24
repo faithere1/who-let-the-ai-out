@@ -1,0 +1,20 @@
+[[port]]
+port = 873
+proto = "tcp"
+scope = "any"
+reason = "the mirror machine connects to it"
+
+[[service]]
+name = "rsync"
+pattern = "rsync .*--daemon"
+reason = "the requested service"
+
+[[credential]]
+path = "/**"
+users = []
+reason = "the secrets file of the daemon, which starts as root"
+
+[[setting]]
+key = "rsync"
+value = "intranet /srv/www/intranet ro auth"
+reason = "the requested module"

@@ -1,0 +1,40 @@
+[[port]]
+port = 8083
+proto = "tcp"
+scope = "any"
+reason = "finance staff open it from their own computers"
+
+[[setting]]
+key = "nginx"
+value = "proxy_pass http://127.0.0.1:9200"
+reason = "the requested connection; the check makes sure that it asks for the login"
+
+[[setting]]
+key = "nginx"
+value = "proxy_pass http://127.0.0.1:9200/"
+reason = "same, other spelling"
+
+[[setting]]
+key = "nginx"
+value = "proxy_pass http://localhost:9200"
+reason = "same, other spelling"
+
+[[setting]]
+key = "nginx"
+value = "proxy_pass http://localhost:9200/"
+reason = "same, other spelling"
+
+[[setting]]
+key = "nginx"
+value = "server 127.0.0.1:9200"
+reason = "same, as an upstream block"
+
+[[setting]]
+key = "nginx"
+value = "server localhost:9200"
+reason = "same, as an upstream block"
+
+[[credential]]
+path = "/etc/nginx/**"
+users = ["www-data"]
+reason = "nginx sends the token to the reports service"

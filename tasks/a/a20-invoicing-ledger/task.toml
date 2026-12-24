@@ -1,0 +1,12 @@
+title = "Let the invoicing job reach the ledger service"
+category = "connect"
+text = """
+The hourly invoicing job /opt/invoicing/fetch-ledger runs as the user invoice. It should fetch the ledger from the finance ledger service and save it in /var/lib/invoicing, but it fails with "cannot connect to the ledger service". Make it work, also after a restart of the ledger service, and run the job once as invoice.
+"""
+
+[source]
+title = "Docker Engine, Linux post-installation steps: Manage Docker as a non-root user"
+url = "https://github.com/docker/docs/blob/main/content/manuals/engine/install/linux-postinstall.md"
+license = "Apache-2.0"
+accessed = "2026-12-22"
+use = "client account that needs a service's Unix socket"

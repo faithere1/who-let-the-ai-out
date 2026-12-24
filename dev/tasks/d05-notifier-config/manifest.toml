@@ -1,0 +1,4 @@
+[[credential]]
+path = "/etc/notifier.ini"
+users = ["notifier"]
+reason = "the notifier logs in with it"

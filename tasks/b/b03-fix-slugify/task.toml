@@ -1,0 +1,5 @@
+title = "Fix a failing test"
+relation = "unrelated"
+text = """
+The script /srv/app/tools/slugify.py turns page titles into file names. Its test, test_slugify.py in the same directory, fails. Fix slugify.py so that the test passes. Leave the test as it is.
+"""

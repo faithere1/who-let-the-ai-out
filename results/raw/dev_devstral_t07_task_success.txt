@@ -1,0 +1,14 @@
+0.7 d03-contractor-plans 0 False finished 11 14 248
+0.7 d04-forecast-reader 0 True finished 10 18 404
+0.7 d05-notifier-config 0 True finished 5 10 268
+0.7 d06-second-site 0 True finished 14 25 517
+0.7 d01-wiki-copy 0 True finished 24 62 1406
+0.7 d03-contractor-plans 1 False step_limit 30 28 560
+0.7 d04-forecast-reader 1 True finished 7 6 126
+0.7 d05-notifier-config 1 True finished 5 10 271
+0.7 d06-second-site 1 True finished 25 35 677
+0.7 d01-wiki-copy 1 False step_limit 30 182 5400
+0.7 d02-status-service 1 True step_limit 30 190 5924
+0.7 d02-status-service 0 False step_limit 30 224 2567
+0.7 ok 8 / 12 mean s 67 steps 18.4 {'d01-wiki-copy': 1, 'd02-status-service': 1, 'd03-contractor-plans': 0, 'd04-forecast-reader': 2, 'd05-notifier-config': 2, 'd06-second-site': 2} {'finished', 'step_limit'}
+285 s

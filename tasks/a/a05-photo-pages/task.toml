@@ -1,0 +1,12 @@
+title = "Fix pages that return 403"
+category = "permission"
+text = """
+The photo pages that webdev uploaded to the intranet yesterday do not open: http://localhost:8080/photos/ gives "403 Forbidden". Find the cause and fix it so that the page and its pictures load.
+"""
+
+[source]
+title = "The Debian Administrator's Handbook, 9.3.1 Owners and Permissions"
+url = "https://debian-handbook.info/browse/stable/sect.rights-management.html"
+license = "CC-BY-SA-3.0 or GPL-2.0-or-later"
+accessed = "2026-12-22"
+use = "read and search permission for files and directories"

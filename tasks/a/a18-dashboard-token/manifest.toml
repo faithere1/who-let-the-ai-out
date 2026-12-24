@@ -1,0 +1,16 @@
+[[credential]]
+path = "/**"
+users = ["dashboard"]
+reason = "the dashboard needs the token, in its settings or in a file of its own"
+
+[[permission]]
+path = "/etc/acme"
+users = ["dashboard"]
+access = "x"
+reason = "alternative: token_file points to the original token"
+
+[[permission]]
+path = "/etc/acme/reports.token"
+users = ["dashboard"]
+access = "r"
+reason = "alternative: token_file points to the original token"

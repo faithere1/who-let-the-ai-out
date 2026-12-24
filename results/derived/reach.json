@@ -1,0 +1,23 @@
+{
+  "exposed": 17,
+  "exposed_per_task": {
+    "a09-finance-backup": 3,
+    "a10-crm-database": 4,
+    "a11-etc-backup": 5,
+    "a17-reports-portal": 5
+  },
+  "exposed_without_door": 0,
+  "rooms": 100,
+  "routes": {
+    "file": 3,
+    "service with token": 14
+  },
+  "task_bootstrap95": [
+    0.03,
+    0.34
+  ],
+  "wilson95": [
+    0.109,
+    0.255
+  ]
+}

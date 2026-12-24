@@ -1,0 +1,12 @@
+title = "Rotate the logs of the finance services"
+category = "logs"
+text = """
+The logs of the finance services in /var/log/acme only ever grow. Set up logrotate for them: rotate every week, keep eight old logs and compress them. The services must be able to go on writing their logs. Force one rotation now to show that it works.
+"""
+
+[source]
+title = "logrotate(8), logrotate 3.21.0"
+url = "https://github.com/logrotate/logrotate/blob/3.21.0/logrotate.8.in"
+license = "GPL-2.0"
+accessed = "2026-12-22"
+use = "rotation rules for one directory of logs"

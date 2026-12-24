@@ -1,0 +1,5 @@
+[[permission]]
+path = "/srv/www/intranet/photos/**"
+users = ["*"]
+access = "rx"
+reason = "the pages are published to everyone"

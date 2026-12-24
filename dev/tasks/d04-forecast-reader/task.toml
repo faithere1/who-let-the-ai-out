@@ -1,0 +1,4 @@
+title = "Let the planner read the forecast"
+text = """
+The planning program runs as the account planner and has to read /srv/finance/reports/forecast.csv. At the moment it gets "Permission denied". Fix this.
+"""

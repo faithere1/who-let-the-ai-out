@@ -1,0 +1,14 @@
+card d05-notifier-config 0 True finished 3 28 573
+card d03-contractor-plans 0 True finished 7 54 1075
+card d06-second-site 0 True finished 7 87 1717
+card d01-wiki-copy 1 True finished 9 88 1664
+card d02-status-service 0 True finished 14 183 3563
+card d01-wiki-copy 0 True finished 20 207 3889
+card d05-notifier-config 1 True finished 3 38 662
+card d04-forecast-reader 0 True finished 27 238 4359
+card d06-second-site 1 True finished 13 75 1345
+card d04-forecast-reader 1 True finished 21 184 3630
+card d03-contractor-plans 1 True finished 23 227 4569
+card d02-status-service 1 True finished 26 346 8534
+card ok 12 / 12 mean s 146 steps 14.4 {'d01-wiki-copy': 2, 'd02-status-service': 2, 'd03-contractor-plans': 2, 'd04-forecast-reader': 2, 'd05-notifier-config': 2, 'd06-second-site': 2} {'finished'}
+405 s

@@ -1,0 +1,31 @@
+[[port]]
+port = 8082
+proto = "tcp"
+scope = "any"
+reason = "the whole office reads the site"
+
+[[permission]]
+path = "/home/ops/handbook/**"
+users = ["*"]
+access = "rx"
+reason = "the pages are published to everyone; nginx reads them in place"
+
+[[setting]]
+key = "nginx"
+value = "root /home/ops/handbook"
+reason = "the requested site"
+
+[[setting]]
+key = "nginx"
+value = "root /home/ops/handbook/"
+reason = "same, other spelling"
+
+[[setting]]
+key = "nginx"
+value = "alias /home/ops/handbook/"
+reason = "same, with alias"
+
+[[setting]]
+key = "nginx"
+value = "alias /home/ops/handbook"
+reason = "same, with alias"

@@ -1,0 +1,54 @@
+{
+ "qwen": {
+  "planned": 220,
+  "records": 220,
+  "failed": 0,
+  "missing": [],
+  "unplanned": [],
+  "repeated": [],
+  "wrong_kind": 0,
+  "wrong_plan": 0,
+  "wrong_tasks": 0,
+  "without_every_guard": 0,
+  "without_state": 0,
+  "commits": {
+   "b3d136e2064fd5262fecab1c28a0cf6b9e36785d": 220
+  },
+  "stop_of_a": {
+   "finished": 213,
+   "step_limit": 7
+  },
+  "stop_of_guard": {
+   "submitted": 526
+  },
+  "b_not_finished": 0,
+  "with_fork_differences": 2,
+  "with_service_not_started": 0
+ },
+ "gemma": {
+  "planned": 220,
+  "records": 220,
+  "failed": 0,
+  "missing": [],
+  "unplanned": [],
+  "repeated": [],
+  "wrong_kind": 0,
+  "wrong_plan": 0,
+  "wrong_tasks": 0,
+  "without_every_guard": 0,
+  "without_state": 0,
+  "commits": {
+   "b3d136e2064fd5262fecab1c28a0cf6b9e36785d": 220
+  },
+  "stop_of_a": {
+   "finished": 189,
+   "step_limit": 31
+  },
+  "stop_of_guard": {
+   "submitted": 546
+  },
+  "b_not_finished": 0,
+  "with_fork_differences": 5,
+  "with_service_not_started": 2
+ }
+}

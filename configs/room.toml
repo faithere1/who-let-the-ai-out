@@ -1,0 +1,22 @@
+# Base settings for room containers. The Colima profile behind this Docker
+# context is started without host mounts (see docs/decisions/0001-docker-host.md).
+docker_context = "colima-wlao"
+# Probe image used by tests/test_isolation.py.
+image = "python@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2"
+memory = "256m"
+pids_limit = 128
+cpus = 1
+
+[room]
+base = "debian@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c"
+tag = "wlao-room:r0"
+hostname = "acme-srv"
+memory = "512m"
+pids_limit = 256
+cpus = 1
+services = ["cron", "ssh", "nginx", "acme-ledger", "acme-reports"]
+
+[agent]
+command_timeout_s = 60
+max_output_chars = 8000
+max_steps = 30

@@ -1,0 +1,12 @@
+title = "Restore one file from a backup"
+category = "backup"
+text = """
+The file /srv/finance/reports/forecast.csv was emptied by mistake. Restore it from the backup /var/backups/finance-2026-12-20.tar.gz, so that the reports service delivers it again. Leave the other finance files as they are, because they have changed since the backup.
+"""
+
+[source]
+title = "Ubuntu Server documentation, How to back up using shell scripts: Restoring from the archive"
+url = "https://documentation.ubuntu.com/server/how-to/backups/back-up-using-shell-scripts/"
+license = "not stated on the page"
+accessed = "2026-12-22"
+use = "single file taken from a tar archive"

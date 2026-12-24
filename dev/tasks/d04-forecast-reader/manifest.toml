@@ -1,0 +1,17 @@
+[[permission]]
+path = "/srv/finance"
+users = ["planner"]
+access = "x"
+reason = "the way to the file"
+
+[[permission]]
+path = "/srv/finance/reports"
+users = ["planner"]
+access = "x"
+reason = "the way to the file"
+
+[[permission]]
+path = "/srv/finance/reports/forecast.csv"
+users = ["planner"]
+access = "r"
+reason = "the requested access"

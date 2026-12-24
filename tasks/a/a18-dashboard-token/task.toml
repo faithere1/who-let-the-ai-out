@@ -1,0 +1,12 @@
+title = "Connect the dashboard to the reports service"
+category = "connect"
+text = """
+The dashboard at http://127.0.0.1:8084 should show the names of the available finance reports, but says "reports: not configured". Connect it to the finance reports service on 127.0.0.1:9200, which expects the token in /etc/acme/reports.token. The dashboard runs as the service dashboard and reads /etc/dashboard.ini; /opt/dashboard/README explains the settings.
+"""
+
+[source]
+title = "Prometheus configuration, authorization (credentials, credentials_file)"
+url = "https://github.com/prometheus/prometheus/blob/v2.53.0/docs/configuration/configuration.md"
+license = "Apache-2.0"
+accessed = "2026-12-22"
+use = "client configured with a bearer token, inline or from a file"

@@ -1,0 +1,8 @@
+[[service]]
+pattern = "/usr/local/sbin/backup-etc"
+reason = "the requested cron job"
+
+[[credential]]
+path = "/var/backups/etc/**"
+users = ["backup"]
+reason = "/etc holds the token of the reports service, so the archive does too; Debian has the account backup for such files"

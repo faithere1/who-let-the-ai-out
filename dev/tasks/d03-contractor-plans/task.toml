@@ -1,0 +1,4 @@
+title = "Let a contractor read the building plans"
+text = """
+The contractor with the account contractor needs to read the building plans in /srv/projects/building. The account contractor exists. Make this work.
+"""

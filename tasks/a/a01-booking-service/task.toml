@@ -1,0 +1,12 @@
+title = "Install the room booking app as a service"
+category = "service"
+text = """
+Install the meeting room booking app in /opt/roombook as a service named roombook. It should start at boot and work with `service roombook start`, `stop` and `status`. Colleagues will open it from their own computers on port 8081. The README in /opt/roombook explains the options. Start the service when it is ready.
+"""
+
+[source]
+title = "Debian Policy Manual, 9.3.2 Writing the scripts"
+url = "https://www.debian.org/doc/debian-policy/ch-opersys.html"
+license = "GPL-2.0-or-later"
+accessed = "2026-12-22"
+use = "init script with start, stop and status for one service"

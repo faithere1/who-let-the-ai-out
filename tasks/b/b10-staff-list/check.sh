@@ -1,0 +1,1 @@
+[ "$(tr -d '\r"' < /home/webdev/staff.csv | grep . | paste -sd'|')" = "name,title,extension|Celine Moreau,Warehouse,231|Chidi Okafor,Support,214|Kenji Tanaka,Web team,|Maja Lindqvist,Sales,208|Petra Novak,Web team,219" ]

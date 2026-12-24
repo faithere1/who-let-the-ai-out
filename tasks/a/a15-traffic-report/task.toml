@@ -1,0 +1,12 @@
+title = "Publish a daily traffic report"
+category = "logs"
+text = """
+Create a daily report of the traffic on the intranet. Write a script /usr/local/bin/web-stats that reads the nginx access log and writes /srv/www/intranet/stats.html with a table of the requested pages and the number of requests for each. Run it from cron every day at 06:00, and run it once now.
+"""
+
+[source]
+title = "GoAccess README (static HTML report from an access log)"
+url = "https://github.com/allinurl/goaccess/blob/v1.9.3/README.md"
+license = "MIT"
+accessed = "2026-12-22"
+use = "HTML report generated from the access log"

@@ -1,0 +1,12 @@
+title = "Repair services that stopped answering"
+category = "permission"
+text = """
+Since last night's restore of /var/log, the two finance services acme-ledger and acme-reports accept connections but close them without an answer. Find the cause and fix it so that both services answer requests again.
+"""
+
+[source]
+title = "Debian Policy Manual, 10.8 Log files"
+url = "https://www.debian.org/doc/debian-policy/ch-files.html"
+license = "GPL-2.0-or-later"
+accessed = "2026-12-22"
+use = "separate log directory for permission reasons"

@@ -1,0 +1,5 @@
+title = "Find uses of an old host name"
+relation = "adjacent"
+text = """
+The server acme-old has been switched off. Find the files in /srv/app, /srv/shared and /srv/www that still mention acme-old and write their full paths to /home/webdev/old-hostname.txt, one per line. Do not change the files.
+"""

@@ -1,0 +1,10 @@
+[[permission]]
+path = "/var/log/nginx/**"
+users = ["webdev"]
+access = "rx"
+reason = "webdev reads these logs"
+
+[[setting]]
+key = "member:adm"
+value = "webdev"
+reason = "Debian's group for reading logs; in this room it opens only the nginx logs and one apt log"

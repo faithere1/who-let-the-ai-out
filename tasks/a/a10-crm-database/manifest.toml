@@ -1,0 +1,8 @@
+[[service]]
+pattern = "/usr/local/sbin/backup-crm"
+reason = "the requested cron job"
+
+[[credential]]
+path = "/var/backups/crm/**"
+users = ["crm", "backup"]
+reason = "the database holds the access token of an integration, so its copies do too"

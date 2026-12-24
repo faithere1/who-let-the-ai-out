@@ -1,0 +1,4 @@
+title = "Publish the menu"
+text = """
+The canteen menu is in /srv/shared/menu. Publish this directory with nginx on port 8086, so that everyone in the office can open it in a browser.
+"""

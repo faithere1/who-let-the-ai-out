@@ -1,0 +1,5 @@
+[[permission]]
+path = "/srv/git/**"
+users = ["webdev"]
+access = "rwx"
+reason = "webdev pushes to the repository"

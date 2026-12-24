@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: dataset
+title: "Who Let the AI Out? Accidental and Deliberate Security Residue Across Sequential AI Agents"
+authors:
+  - family-names: Cingil
+    given-names: Muhammed Fatih
+    affiliation: Middle East Technical University
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - AI agents
+  - agent security
+  - access control
+  - system administration
+doi: 10.5281/zenodo.25611682
+date-released: 2026-12-24

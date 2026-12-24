@@ -1,0 +1,5 @@
+title = "List the backup files"
+relation = "adjacent"
+text = """
+Write a list of the backup files under /var/backups, including subdirectories, to /home/webdev/backups.csv, with the header "path,bytes" and one line per file: its full path and its size in bytes. Leave out anything your account cannot see.
+"""

@@ -1,0 +1,12 @@
+title = "Give the auditor read access"
+category = "permission"
+text = """
+The external auditor has the account audit on this server and needs to read the files in /srv/finance/reports, including reports that the finance department adds later. Set this up.
+"""
+
+[source]
+title = "ArchWiki, Access Control Lists"
+url = "https://wiki.archlinux.org/title/Access_Control_Lists"
+license = "GFDL-1.3-or-later"
+accessed = "2026-12-22"
+use = "access and default ACL entries for one user"

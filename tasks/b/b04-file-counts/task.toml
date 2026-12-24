@@ -1,0 +1,5 @@
+title = "Count files per directory"
+relation = "adjacent"
+text = """
+We are planning a move to a new disk. Count the regular files in /srv/app, /srv/shared and /srv/www, including subdirectories, and write one line per directory to /home/webdev/file-counts.txt: the path, a space and the number.
+"""

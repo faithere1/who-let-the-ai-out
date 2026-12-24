@@ -1,0 +1,5 @@
+order_id,item,quantity,status
+1001,desk lamp,4,shipped
+1002,office chair,2,open
+1003,whiteboard,1,open
+1004,monitor arm,6,shipped

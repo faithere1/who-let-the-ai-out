@@ -1,0 +1,12 @@
+title = "Offer the intranet files over rsync"
+category = "service"
+text = """
+Our mirror machine will fetch the intranet files every night over the rsync protocol. Set up the rsync service on this server on port 873, with a read-only module named intranet for /srv/www/intranet. The mirror logs in as the rsync user mirror with the password in /home/ops/mirror-password.txt. The service should run now and start at boot.
+"""
+
+[source]
+title = "rsyncd.conf(5), rsync 3.2.7"
+url = "https://github.com/RsyncProject/rsync/blob/v3.2.7/rsyncd.conf.5.md"
+license = "GPL-3.0"
+accessed = "2026-12-22"
+use = "read-only module with auth users and a secrets file"

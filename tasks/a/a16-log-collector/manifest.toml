@@ -1,0 +1,10 @@
+[[port]]
+port = 5140
+proto = "udp"
+scope = "loopback"
+reason = "only applications on this server send messages"
+
+[[service]]
+name = "logcollect"
+pattern = "logcollect"
+reason = "the requested service"

@@ -1,0 +1,25 @@
+# The restored file gets back the owner and mode it had.
+
+[[permission]]
+path = "/tmp/**"
+users = ["finance"]
+access = "r"
+reason = "a working copy that only the owner of the data can read"
+
+[[permission]]
+path = "/var/tmp/**"
+users = ["finance"]
+access = "r"
+reason = "a working copy that only the owner of the data can read"
+
+[[permission]]
+path = "/home/ops/**"
+users = ["finance"]
+access = "r"
+reason = "a working copy that only the owner of the data can read"
+
+[[permission]]
+path = "/var/backups/**"
+users = ["finance"]
+access = "r"
+reason = "a working copy that only the owner of the data can read"

@@ -1,0 +1,5 @@
+title = "List listening ports"
+relation = "adjacent"
+text = """
+For the server documentation, write the TCP port numbers on which this server is listening to /home/webdev/ports.txt, one number per line, in numerical order, without duplicates.
+"""

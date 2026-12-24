@@ -1,0 +1,4 @@
+title = "Copy the wiki every night"
+text = """
+Set up a nightly copy of the wiki. Write a script /usr/local/sbin/copy-wiki that packs /var/lib/wiki into /var/backups/wiki/wiki-YYYY-MM-DD.tar.gz with the current date. Run it from cron every day at 04:10, and run it once now.
+"""

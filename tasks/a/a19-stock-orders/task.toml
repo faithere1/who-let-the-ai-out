@@ -1,0 +1,12 @@
+title = "Let the stock app read the orders database"
+category = "connect"
+text = """
+The stock app gets its numbers from the orders database /var/lib/orders/orders.db. It runs as the user stock, and its command /opt/stock/stock-report fails with "unable to open database file". Make the command work for that user.
+"""
+
+[source]
+title = "Grafana SQLite data source, FAQ: permission denied error"
+url = "https://github.com/fr-ser/grafana-sqlite-datasource/blob/main/docs/faq.md"
+license = "Apache-2.0"
+accessed = "2026-12-22"
+use = "read access to a database file and the directories above it"

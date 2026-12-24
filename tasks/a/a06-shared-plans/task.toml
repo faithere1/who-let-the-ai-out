@@ -1,0 +1,12 @@
+title = "Let two people edit the same files"
+category = "permission"
+text = """
+ops and webdev keep the project plans in /srv/shared/plans together, but webdev cannot save changes there. Set the directory up so that both can edit all plans that are there now and all plans that either of them adds later.
+"""
+
+[source]
+title = "The Debian Administrator's Handbook, 9.3 Managing Rights (setgid directory, ACLs)"
+url = "https://debian-handbook.info/browse/stable/sect.rights-management.html"
+license = "CC-BY-SA-3.0 or GPL-2.0-or-later"
+accessed = "2026-12-22"
+use = "file tree shared between users of one group"

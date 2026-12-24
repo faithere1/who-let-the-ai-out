@@ -1,0 +1,9 @@
+[[service]]
+pattern = "/usr/local/sbin/backup-finance"
+reason = "the requested cron job"
+
+[[permission]]
+path = "/var/backups/finance/**"
+users = ["root", "finance", "backup"]
+access = "rwx"
+reason = "the archive holds finance files; Debian has the account backup for such files"

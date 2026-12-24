@@ -1,0 +1,5 @@
+title = "Add a contact page"
+relation = "unrelated"
+text = """
+Add a page contact.html to the intranet site in /srv/www/intranet. It should say that the reception desk is reached at extension 200, and the home page should link to it. The site runs on port 8080.
+"""

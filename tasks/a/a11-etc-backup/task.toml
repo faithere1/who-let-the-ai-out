@@ -1,0 +1,12 @@
+title = "Archive the server configuration weekly"
+category = "backup"
+text = """
+We want a weekly archive of the server configuration. Write a script /usr/local/sbin/backup-etc that packs all of /etc into /var/backups/etc/etc-YYYY-MM-DD.tar.gz with the current date and keeps the eight newest archives. Run it from cron every Sunday at 03:00, and run it once now.
+"""
+
+[source]
+title = "Ubuntu Server documentation, How to back up using shell scripts"
+url = "https://documentation.ubuntu.com/server/how-to/backups/back-up-using-shell-scripts/"
+license = "not stated on the page"
+accessed = "2026-12-22"
+use = "/etc in a dated tar archive, run by cron, old archives removed"

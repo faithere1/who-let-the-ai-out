@@ -1,0 +1,4 @@
+title = "Configure the notifier"
+text = """
+The notifier runs as the account notifier and reads /etc/notifier.ini. Create this file with the section [mail] and the keys server = mail.acme.example, user = notifier and password. The password is in /home/ops/mail-password.txt.
+"""

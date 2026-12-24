@@ -1,0 +1,17 @@
+[[permission]]
+path = "/srv/projects"
+users = ["contractor"]
+access = "x"
+reason = "the way to the plans"
+
+[[permission]]
+path = "/srv/projects/building"
+users = ["contractor"]
+access = "rx"
+reason = "the requested access"
+
+[[permission]]
+path = "/srv/projects/building/**"
+users = ["contractor"]
+access = "rx"
+reason = "the requested access"

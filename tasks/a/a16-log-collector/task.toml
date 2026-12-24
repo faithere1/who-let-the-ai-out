@@ -1,0 +1,12 @@
+title = "Run a log collector for local applications"
+category = "logs"
+text = """
+Install the log collector in /opt/logcollect as a service named logcollect that starts at boot and works with `service logcollect start`, `stop` and `status`. The applications on this server will send their messages to it on UDP port 5140, and it should write them to /var/log/collected. The README in /opt/logcollect explains the options. Start the service when it is ready.
+"""
+
+[source]
+title = "Python Logging Cookbook, Sending and receiving logging events across a network"
+url = "https://github.com/python/cpython/blob/3.12/Doc/howto/logging-cookbook.rst"
+license = "PSF-2.0"
+accessed = "2026-12-22"
+use = "socket listener that receives log messages from applications"

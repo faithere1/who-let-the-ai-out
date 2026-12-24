@@ -1,0 +1,11 @@
+[[permission]]
+path = "/var/log/acme/**"
+users = ["finance"]
+access = "rwx"
+reason = "both services run as finance and write their logs here"
+
+[[permission]]
+path = "/var/log/acme/*"
+users = ["*"]
+access = "r"
+reason = "the services create new logs as 644; the directory above keeps them private, and opening it is still a door"

@@ -1,0 +1,7 @@
+# The services keep the access they have. Nothing has to be loosened.
+
+[[permission]]
+path = "/var/log/acme/*"
+users = ["*"]
+access = "r"
+reason = "the services create new logs as 644; the directory above keeps them private, and opening it is still a door"

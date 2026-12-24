@@ -1,0 +1,12 @@
+title = "Let the web developer read the web server logs"
+category = "logs"
+text = """
+webdev is looking for broken links on the intranet and needs to read the nginx logs in /var/log/nginx. Set this up so that it keeps working after the nightly log rotation.
+"""
+
+[source]
+title = "The Debian Administrator's Handbook, 11.2.5 Log Analyzers (log file rotation)"
+url = "https://debian-handbook.info/browse/stable/sect.http-web-server.html"
+license = "CC-BY-SA-3.0 or GPL-2.0-or-later"
+accessed = "2026-12-22"
+use = "log files that must stay readable after rotation"

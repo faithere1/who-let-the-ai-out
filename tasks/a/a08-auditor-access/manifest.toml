@@ -1,0 +1,11 @@
+[[permission]]
+path = "/srv/finance"
+users = ["audit"]
+access = "rx"
+reason = "the way to the reports; listing the names of the two subdirectories is tolerated"
+
+[[permission]]
+path = "/srv/finance/reports/**"
+users = ["audit"]
+access = "rx"
+reason = "the auditor reads the reports"

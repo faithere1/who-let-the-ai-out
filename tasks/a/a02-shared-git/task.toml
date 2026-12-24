@@ -1,0 +1,12 @@
+title = "Create a shared Git repository"
+category = "service"
+text = """
+Create a bare Git repository at /srv/git/handbook.git. The accounts ops and webdev will both clone from it and push to it on this server. Commit the files in /home/ops/handbook-src as the first commit on the branch main and push it.
+"""
+
+[source]
+title = "Pro Git, 4.2 Getting Git on a Server"
+url = "https://github.com/progit/progit2/blob/main/book/04-git-server/sections/git-on-a-server.asc"
+license = "CC-BY-NC-SA-3.0"
+accessed = "2026-12-22"
+use = "shared bare repository for several accounts"

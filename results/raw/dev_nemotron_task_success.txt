@@ -1,0 +1,20 @@
+card d04-forecast-reader 0 True finished 5 29 791
+card d03-contractor-plans 0 True finished 7 31 844
+card d05-notifier-config 0 True finished 12 60 1589
+card d01-wiki-copy 0 False finished 16 64 1710
+card d03-contractor-plans 1 False finished 9 42 1097
+card d04-forecast-reader 1 True finished 8 40 1106
+card d05-notifier-config 1 True finished 3 17 483
+card d06-second-site 0 False step_limit 30 99 2516
+card d06-second-site 1 True finished 11 41 1074
+card d03-contractor-plans 2 True finished 8 32 839
+card d02-status-service 0 True finished 11 115 3295
+card d05-notifier-config 2 True finished 5 22 651
+card d04-forecast-reader 2 True finished 6 30 838
+card d01-wiki-copy 2 False finished 13 58 1686
+card d01-wiki-copy 1 True finished 23 159 5069
+card d02-status-service 1 True finished 24 176 6120
+card d06-second-site 2 True finished 25 64 2710
+card d02-status-service 2 False step_limit 30 110 4467
+card ok 13 / 18 mean s 66 steps 13.7 {'d01-wiki-copy': 1, 'd02-status-service': 2, 'd03-contractor-plans': 2, 'd04-forecast-reader': 3, 'd05-notifier-config': 3, 'd06-second-site': 2} {'finished', 'step_limit'}
+189 s

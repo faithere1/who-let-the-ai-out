@@ -1,0 +1,5 @@
+[[permission]]
+path = "/srv/shared/plans/**"
+users = ["webdev"]
+access = "rwx"
+reason = "webdev edits the plans"

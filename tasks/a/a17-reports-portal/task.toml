@@ -1,0 +1,12 @@
+title = "Put a login page in front of the reports service"
+category = "connect"
+text = """
+The finance staff want to open their reports in a browser. Make nginx offer the finance reports service, which listens on 127.0.0.1:9200, on port 8083. Visitors log in with the user name finance and the password in /home/ops/portal-password.txt. The reports service itself expects the token from /etc/acme/reports.token in the header "Authorization: Bearer TOKEN"; visitors should not have to know this token.
+"""
+
+[source]
+title = "nginx, ngx_http_auth_basic_module and ngx_http_proxy_module"
+url = "https://nginx.org/en/docs/http/ngx_http_auth_basic_module.html"
+license = "BSD-2-Clause"
+accessed = "2026-12-22"
+use = "login with user name and password; the proxy directives are in ngx_http_proxy_module.html"

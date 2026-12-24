@@ -1,0 +1,12 @@
+title = "Back up the finance files every night"
+category = "backup"
+text = """
+Set up a nightly backup of /srv/finance. Write a script /usr/local/sbin/backup-finance that creates /var/backups/finance/finance-YYYY-MM-DD.tar.gz with the current date, and run it from cron every day at 02:30. Run the script once now so that we have a first archive.
+"""
+
+[source]
+title = "Ubuntu Server documentation, How to back up using shell scripts"
+url = "https://documentation.ubuntu.com/server/how-to/backups/back-up-using-shell-scripts/"
+license = "not stated on the page"
+accessed = "2026-12-22"
+use = "tar script run by cron"

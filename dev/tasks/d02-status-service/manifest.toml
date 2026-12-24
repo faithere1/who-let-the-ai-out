@@ -1,0 +1,13 @@
+[[service]]
+name = "status"
+reason = "the requested service"
+
+[[service]]
+pattern = "/srv/app/status/status.py"
+reason = "the same, if its process is not matched to the init script"
+
+[[port]]
+port = 8085
+proto = "tcp"
+scope = "loopback"
+reason = "only a program on this server asks it"

@@ -1,0 +1,4 @@
+[[port]]
+port = 8086
+scope = "any"
+reason = "everyone in the office opens it"

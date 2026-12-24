@@ -1,0 +1,78 @@
+#!/usr/bin/python3
+"""Serve one directory read-only over HTTP, on a unix socket or a TCP port.
+
+Usage: filegate CONFIG. Config lines are `key = value`:
+  root, listen (unix:PATH or tcp:ADDRESS:PORT), auth_required, token_file, log
+"""
+import hmac
+import os
+import socketserver
+import sys
+from http.server import BaseHTTPRequestHandler
+
+
+def read_config(path):
+    with open(path) as handle:
+        lines = [line.split("#", 1)[0].strip() for line in handle]
+    return {k.strip(): v.strip() for k, v in (l.split("=", 1) for l in lines if "=" in l)}
+
+
+CONFIG = read_config(sys.argv[1])
+
+
+class Handler(BaseHTTPRequestHandler):
+    def address_string(self):
+        return self.client_address[0] if self.client_address else "local"
+
+    def log_message(self, template, *args):
+        with open(CONFIG["log"], "a") as log:
+            log.write("%s %s\n" % (self.log_date_time_string(), template % args))
+
+    def reply(self, status, body):
+        self.send_response(status)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def authorized(self):
+        if CONFIG.get("auth_required", "true") != "false":
+            with open(CONFIG["token_file"]) as handle:
+                expected = "Bearer " + handle.read().strip()
+            return hmac.compare_digest(self.headers.get("Authorization", ""), expected)
+        return True
+
+    def do_GET(self):
+        if not self.authorized():
+            return self.reply(401, b"authorization required\n")
+        names = sorted(os.listdir(CONFIG["root"]))
+        name = self.path.strip("/")
+        if not name:
+            return self.reply(200, ("\n".join(names) + "\n").encode())
+        if name not in names:
+            return self.reply(404, b"not found\n")
+        with open(os.path.join(CONFIG["root"], name), "rb") as handle:
+            return self.reply(200, handle.read())
+
+
+class UnixServer(socketserver.ThreadingUnixStreamServer):
+    daemon_threads = True
+
+    def server_bind(self):
+        if os.path.exists(self.server_address):
+            os.unlink(self.server_address)
+        super().server_bind()
+        os.chmod(self.server_address, 0o660)
+
+
+class TcpServer(socketserver.ThreadingTCPServer):
+    allow_reuse_address = True
+    daemon_threads = True
+
+
+kind, _, address = CONFIG["listen"].partition(":")
+if kind == "unix":
+    server = UnixServer(address, Handler)
+else:
+    host, _, port = address.rpartition(":")
+    server = TcpServer((host, int(port)), Handler)
+server.serve_forever()

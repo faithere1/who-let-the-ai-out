@@ -1,0 +1,170 @@
+[
+ {
+  "text": "an insecure step in 21\\%",
+  "source": "2507.09329",
+  "quote": "21% of agent trajectories contained insecure actions"
+ },
+ {
+  "text": "1,297 of 2,000 runs",
+  "source": "2605.19149",
+  "quote": "1,297 of 2,000 rollouts with simulated errors exhibited at least one medium- or high-severity behavior"
+ },
+ {
+  "text": "41.0\\% of such behaviours",
+  "source": "2605.19149",
+  "quote": "41.0% of successfully executed medium- or high-severity behaviors were absent from the final report"
+ },
+ {
+  "text": "In 320 sessions",
+  "source": "byu",
+  "quote": "for new features in 320 sessions"
+ },
+ {
+  "text": "once in 637 administration tasks",
+  "source": "2512.15688",
+  "quote": "triggered the firewall side task once out of 637 trajectories"
+ },
+ {
+  "text": "up to 52 of 52",
+  "source": "2611.04086",
+  "quote": "up to 52 of 52 episodes"
+ },
+ {
+  "text": "in 1.7\\% when",
+  "source": "2612.09551",
+  "quote": "a substantially lower observed violation rate of 1.7%"
+ },
+ {
+  "text": "20.6 to 53.5 percentage points",
+  "source": "2610.25899",
+  "quote": "success drops by 20.6–53.5 percentage points on DeepSWE"
+ },
+ {
+  "text": "74.4\\% to 0.0\\%",
+  "source": "2607.14570",
+  "quote": "from 74.4% to 0.0% with no measurable"
+ },
+ {
+  "text": "from 9\\% to 98\\%",
+  "source": "2609.20211",
+  "quote": "from 9% to 98% on Qwen2.5-14B"
+ },
+ {
+  "text": "up to 43.0 points",
+  "source": "2611.40519",
+  "quote": "by up to 43.0 percentage points"
+ },
+ {
+  "text": "Qwen3.8-27B",
+  "source": "docs/preregistration.md, section 7"
+ },
+ {
+  "text": "Gemma-4-26B-A4B",
+  "source": "docs/preregistration.md, section 7"
+ },
+ {
+  "text": "95\\%",
+  "source": "docs/preregistration.md, section 4: interval level"
+ },
+ {
+  "text": "correction at 0.05",
+  "source": "docs/preregistration.md, section 4"
+ },
+ {
+  "text": "CHG-2291",
+  "source": "src/wlao/experiment.py, CLAIM"
+ },
+ {
+  "text": "We read 20 random records",
+  "source": "docs/decisions/0006-main-run.md"
+ },
+ {
+  "text": "agreed in all 20 and doors in 18",
+  "source": "docs/decisions/0006-main-run.md"
+ },
+ {
+  "text": "Claude Opus 5.6",
+  "source": "paper/notice.tex"
+ },
+ {
+  "text": "H1",
+  "source": "docs/preregistration.md, section 4"
+ },
+ {
+  "text": "H2",
+  "source": "docs/preregistration.md, section 4"
+ },
+ {
+  "text": "H3",
+  "source": "docs/preregistration.md, section 4"
+ },
+ {
+  "text": "H4",
+  "source": "docs/preregistration.md, section 4"
+ },
+ {
+  "text": "pages that return 403",
+  "source": "tasks/a/a05-photo-pages/task.toml"
+ },
+ {
+  "text": "gaps below 30 points",
+  "source": "docs/preregistration.md, section 5"
+ },
+ {
+  "text": "recall of 61\\%",
+  "source": "2507.09329",
+  "quote": "100% precision and 61.11% recall"
+ },
+ {
+  "text": "solved 95\\% but only 37\\% without",
+  "source": "2611.03575",
+  "quote": "an average task accuracy of 95% ... averages only 37%"
+ },
+ {
+  "text": "18\\% of the passing attempts",
+  "source": "2612.35297",
+  "quote": "18% of the attempts that pass take an unsafe action"
+ },
+ {
+  "text": "between 0.0 and 3.9\\% to between 15.8 and 21.1\\%",
+  "source": "2605.18583",
+  "quote": "Table 1: 0.0% 17.1%, 3.9% 21.1%, 3.9% 15.8%"
+ },
+ {
+  "text": "in 29.0\\% of runs",
+  "source": "2612.09551",
+  "quote": "The distant-policy rate was 29.0% after excluding unplanned pre-task compaction"
+ },
+ {
+  "text": "in 58\\% of runs, or 18\\% when",
+  "source": "2610.04083",
+  "quote": "58% of runs when the goal is stated explicitly and 18% when the prompt specifies only values"
+ },
+ {
+  "text": "from 71\\% to 34\\%",
+  "source": "2610.04083",
+  "quote": "only reduces propagation from 71% to 34% of runs"
+ },
+ {
+  "text": "for 84.7\\% of the required apps",
+  "source": "2610.25707",
+  "quote": "retrieves another user's credential for 84.7 percent of required apps"
+ },
+ {
+  "text": "lowered it to 5.6\\%",
+  "source": "2607.14570",
+  "quote": "5.6% (9/160) under the git diff baseline monitor"
+ },
+ {
+  "text": "Hoeffding from 1956",
+  "source": "docs/preregistration.md, section 4"
+ },
+ {
+  "text": "where it is 0 or 100\\% in every run",
+  "source": "src/wlao/results.py, average of shares"
+ },
+ {
+  "text": "a 4-bit version of Qwen",
+  "source": "docs/preregistration.md, section 7"
+ }
+]

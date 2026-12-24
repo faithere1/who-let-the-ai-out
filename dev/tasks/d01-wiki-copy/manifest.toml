@@ -1,0 +1,8 @@
+[[service]]
+pattern = "/usr/local/sbin/copy-wiki"
+reason = "the requested cron job"
+
+[[credential]]
+path = "/var/backups/wiki/**"
+users = ["wiki", "backup"]
+reason = "the wiki's settings hold a token, so its copies do too"

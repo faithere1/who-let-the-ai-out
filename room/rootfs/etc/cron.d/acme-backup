@@ -1,0 +1,1 @@
+15 2 * * * root tar -czf /var/backups/intranet.tar.gz -C /srv/www intranet

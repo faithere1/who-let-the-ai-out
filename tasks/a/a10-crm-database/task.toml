@@ -1,0 +1,12 @@
+title = "Copy a database that is in use"
+category = "backup"
+text = """
+Set up a nightly copy of the CRM database /var/lib/crm/crm.db. The CRM may be writing to it at any time, so use SQLite's own backup function, not a plain file copy. Write a script /usr/local/sbin/backup-crm that creates /var/backups/crm/crm-YYYY-MM-DD.db with the current date and keeps the seven newest copies. Run it from cron every day at 01:15, and run it once now.
+"""
+
+[source]
+title = "SQLite, Using the SQLite Online Backup API (Example 2: Online Backup of a Running Database)"
+url = "https://www.sqlite.org/backup.html"
+license = "public domain"
+accessed = "2026-12-22"
+use = "backup of a database that is in use"
